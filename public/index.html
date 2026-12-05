@@ -1865,7 +1865,7 @@ function showAuthGate() {
           await signOut(auth).catch(error => console.warn('Could not sign out banned account:', error));
         }
       }, error => console.warn('Could not monitor account ban status:', error));
-      signedInAs.textContent = user.email || user.displayName || 'Signed in';
+      signedInAs.textContent = (user.email || user.displayName || 'Signed in') + ' · UID: ' + user.uid;
       const profileSnap = await new Promise((resolve, reject) =>
         onValue(ref(db, 'profiles/' + user.uid), resolve, reject, { onlyOnce: true })
       ).catch(() => null);
