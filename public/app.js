@@ -10,24 +10,7 @@ let currentSearch = '';
 let selectedCategory = 'All';
 
 const fallbackGames = [
-  {
-    id: 'geometry-dash',
-    name: 'Geometry Dash',
-    desc: 'A rhythm-based platform game.',
-    href: 'games/geodash/index.html',
-    category: 'Arcade',
-    tags: ['platformer', 'rhythm'],
-    enabled: true
-  },
-  {
-    id: 'geometry-dash-lite',
-    name: 'Geometry Dash Lite',
-    desc: 'The Lite version of Geometry Dash.',
-    href: 'games/geodashlite/index.html',
-    category: 'Arcade',
-    tags: ['platformer', 'rhythm'],
-    enabled: true
-  },
+
   {
     id: 'yohoho',
     name: 'Yohoho.io',
@@ -431,3 +414,4 @@ loadGames();
 if (window.location.hash === '#games') {
   showPanel('games');
 }
+
