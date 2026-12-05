@@ -2,7 +2,7 @@
 
 // ============================================================
 // SCARLET - LOCAL GAME LIBRARY
-// Fih! + Core Ball + Slope + Driving Mad
+// Scarlet game library
 // ============================================================
 
 let games = [];
@@ -28,15 +28,6 @@ const fallbackGames = [
     tags: [],
     enabled: true
 },
-  {
-    id: 'snake-io',
-    name: 'Snake.io',
-    desc: 'Grow your snake, collect food, and compete to become the biggest.',
-    href: 'games/snake-io/chompchomp-io-main/index.html',
-    category: 'Arcade',
-    tags: [],
-    enabled: true
-  },
     {
     id: 'polytrack',
     name: 'PolyTrack',
@@ -158,9 +149,6 @@ function getGameUrl(game) {
     href = 'games/slope-new/Slope-main/index.html';
   }
 
-  if (game.id === 'fih') {
-    href = 'FIH/FIH.html';
-  }
 
   try {
     const url = new URL(href, window.location.href);
@@ -360,7 +348,6 @@ function showPanel(id) {
 tabs.forEach(tab => {
   tab.addEventListener('click', () => {
     showPanel(tab.dataset.tab);
-    showRandomTabGif();
   });
 });
 
