@@ -2,7 +2,7 @@
 
 // ============================================================
 // SCARLET - LOCAL GAME LIBRARY
-// Fih! + Core Ball + Slope + Driving Mad
+// Scarlet game library
 // ============================================================
 
 let games = [];
@@ -17,50 +17,6 @@ const fallbackGames = [
     href: 'games/yohoho.io/index.html',
     category: 'Arcade',
     tags: ['pirate', 'multiplayer', 'arena'],
-    enabled: true
-  },
-{
-    id: 'shell-shockers',
-    name: 'Shell Shockers',
-    desc: 'An online multiplayer egg-themed shooter.',
-    href: 'games/shell-shockers/index.html',
-    category: 'Action',
-    tags: [],
-    enabled: true
-},
-  {
-    id: 'snake-io',
-    name: 'Snake.io',
-    desc: 'Grow your snake, collect food, and compete to become the biggest.',
-    href: 'games/snake-io/chompchomp-io-main/index.html',
-    category: 'Arcade',
-    tags: [],
-    enabled: true
-  },
-    {
-    id: 'polytrack',
-    name: 'PolyTrack',
-    desc: 'A fast-paced low-poly racing game with tracks, stunts, and time trials.',
-    href: 'games/polytrack-main/polytrack-main/index.html',
-    category: 'Racing',
-    tags: [],
-    enabled: true
-  },{
-    id: 'fih',
-    name: 'Fih!',
-    desc: 'A customizable image spinner. Upload your own PNG and change its size, speed, axis, colors, and direction.',
-    href: 'FIH/FIH.html',
-    category: 'Tools',
-    tags: [],
-    enabled: true
-  },
-  {
-    id: 'core-ball',
-    name: 'Core Ball',
-    desc: 'A timing game where you launch pins into the rotating core. Your progress is saved in this browser.',
-    href: 'coreball/index.html',
-    category: 'Arcade',
-    tags: [],
     enabled: true
   },
   {
@@ -158,9 +114,6 @@ function getGameUrl(game) {
     href = 'games/slope-new/Slope-main/index.html';
   }
 
-  if (game.id === 'fih') {
-    href = 'FIH/FIH.html';
-  }
 
   try {
     const url = new URL(href, window.location.href);
@@ -360,7 +313,6 @@ function showPanel(id) {
 tabs.forEach(tab => {
   tab.addEventListener('click', () => {
     showPanel(tab.dataset.tab);
-    showRandomTabGif();
   });
 });
 
