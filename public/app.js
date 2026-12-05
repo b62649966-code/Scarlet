@@ -20,32 +20,6 @@ const fallbackGames = [
     enabled: true
   },
   {
-    id: 'polytrack',
-    name: 'PolyTrack',
-    desc: 'A fast-paced low-poly racing game with tracks, stunts, and time trials.',
-    href: 'games/polytrack-main/polytrack-main/index.html',
-    category: 'Racing',
-    tags: [],
-    enabled: true
-  },{
-    id: 'fih',
-    name: 'Fih!',
-    desc: 'A customizable image spinner. Upload your own PNG and change its size, speed, axis, colors, and direction.',
-    href: 'FIH/FIH.html',
-    category: 'Tools',
-    tags: [],
-    enabled: true
-  },
-  {
-    id: 'core-ball',
-    name: 'Core Ball',
-    desc: 'A timing game where you launch pins into the rotating core. Your progress is saved in this browser.',
-    href: 'coreball/index.html',
-    category: 'Arcade',
-    tags: [],
-    enabled: true
-  },
-  {
     id: 'slope',
     name: 'Slope',
     desc: 'A fast-paced 3D endless running game. Avoid obstacles and stay on the track.',
