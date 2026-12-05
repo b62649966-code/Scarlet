@@ -19,16 +19,7 @@ const fallbackGames = [
     tags: ['pirate', 'multiplayer', 'arena'],
     enabled: true
   },
-{
-    id: 'shell-shockers',
-    name: 'Shell Shockers',
-    desc: 'An online multiplayer egg-themed shooter.',
-    href: 'games/shell-shockers/index.html',
-    category: 'Action',
-    tags: [],
-    enabled: true
-},
-    {
+  {
     id: 'polytrack',
     name: 'PolyTrack',
     desc: 'A fast-paced low-poly racing game with tracks, stunts, and time trials.',
