@@ -20,21 +20,66 @@ const fallbackGames = [
     enabled: true
   },
   {
+    id: 'shell-shockers',
+    name: 'Shell Shockers',
+    desc: 'An online multiplayer egg-themed shooter.',
+    href: 'games/shell-shockers/index.html',
+    category: 'Action',
+    tags: ['multiplayer', 'shooter'],
+    enabled: true
+  },
+  {
+    id: 'snake-io',
+    name: 'Snake.io',
+    desc: 'Grow your snake, collect food, and compete to become the biggest.',
+    href: 'games/snake-io/chompchomp-io-main/index.html',
+    category: 'Arcade',
+    tags: ['snake', 'multiplayer'],
+    enabled: true
+  },
+  {
+    id: 'polytrack',
+    name: 'PolyTrack',
+    desc: 'A fast-paced low-poly racing game with tracks, stunts, and time trials.',
+    href: 'games/polytrack-main/polytrack-main/index.html',
+    category: 'Racing',
+    tags: ['racing', 'tracks'],
+    enabled: true
+  },
+  {
+    id: 'fih',
+    name: 'Fih!',
+    desc: 'A customizable image spinner. Upload your own PNG and change its size, speed, axis, colors, and direction.',
+    href: 'FIH/FIH.html',
+    category: 'Tools',
+    tags: ['spinner', 'image'],
+    enabled: true
+  },
+  {
+    id: 'core-ball',
+    name: 'Core Ball',
+    desc: 'A timing game where you launch pins into the rotating core. Your progress is saved in this browser.',
+    href: 'coreball/index.html',
+    category: 'Arcade',
+    tags: ['timing', 'arcade'],
+    enabled: true
+  },
+  {
     id: 'slope',
     name: 'Slope',
     desc: 'A fast-paced 3D endless running game. Avoid obstacles and stay on the track.',
     href: 'games/slope-new/Slope-main/index.html',
     category: 'Arcade',
-    tags: [],
+    tags: ['3d', 'runner'],
     enabled: true
-  }  ,
+  },
   {
     id: 'driving-mad',
     name: 'Driving Mad',
     desc: 'A driving challenge where you navigate tricky tracks and obstacles.',
     href: '3kh0-assets/index.html',
     category: 'Racing',
-    tags: [],
+    tags: ['driving', 'cars'],
     enabled: true
   }
 ];
