@@ -1,4 +1,4 @@
-﻿'use strict';
+'use strict';
 
 // ============================================================
 // SCARLET - LOCAL GAME LIBRARY
@@ -15,7 +15,7 @@ const fallbackGames = [
     id: 'yohoho',
     name: 'Yohoho.io',
     desc: 'A pirate-themed multiplayer arena game.',
-    href: 'games/yohoho.io/index.html',
+    href: 'https://yohoho.io/',
     category: 'Arcade',
     tags: ['pirate', 'multiplayer', 'arena'],
     enabled: true
@@ -24,7 +24,7 @@ const fallbackGames = [
     id: 'polytrack',
     name: 'PolyTrack',
     desc: 'A fast-paced low-poly racing game with tracks, stunts, and time trials.',
-    href: 'games/polytrack-main/polytrack-main/index.html',
+    href: 'https://www.kodub.com/apps/polytrack',
     category: 'Racing',
     tags: ['racing', 'tracks'],
     enabled: true
@@ -42,7 +42,7 @@ const fallbackGames = [
     id: 'slope',
     name: 'Slope',
     desc: 'A fast-paced 3D endless running game. Avoid obstacles and stay on the track.',
-    href: 'games/slope-new/Slope-main/index.html',
+    href: 'https://slopegame.com/',
     category: 'Arcade',
     tags: ['3d', 'runner'],
     enabled: true
@@ -127,10 +127,6 @@ function getGameUrl(game) {
 
   if (game.id === 'core-ball') {
     href = 'coreball/index.html';
-  }
-
-  if (game.id === 'slope') {
-    href = 'games/slope-new/Slope-main/index.html';
   }
 
 
