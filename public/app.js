@@ -15,7 +15,7 @@ const fallbackGames = [
     id: 'yohoho',
     name: 'Yohoho.io',
     desc: 'A pirate-themed multiplayer arena game.',
-    href: 'https://yohoho.io/',
+    href: 'games/yohoho.io/index.html',
     category: 'Arcade',
     tags: ['pirate', 'multiplayer', 'arena'],
     enabled: true
@@ -24,7 +24,7 @@ const fallbackGames = [
     id: 'polytrack',
     name: 'PolyTrack',
     desc: 'A fast-paced low-poly racing game with tracks, stunts, and time trials.',
-    href: 'https://www.kodub.com/apps/polytrack',
+    href: 'games/polytrack-main/polytrack-main/index.html',
     category: 'Racing',
     tags: ['racing', 'tracks'],
     enabled: true
@@ -42,7 +42,7 @@ const fallbackGames = [
     id: 'slope',
     name: 'Slope',
     desc: 'A fast-paced 3D endless running game. Avoid obstacles and stay on the track.',
-    href: 'https://slopegame.com/',
+    href: 'games/slope-new/Slope-main/index.html',
     category: 'Arcade',
     tags: ['3d', 'runner'],
     enabled: true
